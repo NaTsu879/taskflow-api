@@ -1,0 +1,9 @@
+-r requirements.txt
+pytest>=8.3
+pytest-django>=4.9
+pytest-cov>=5.0
+factory-boy>=3.3
+ruff>=0.6
+black>=24.8
+pre-commit>=3.8
+django-debug-toolbar>=4.4
